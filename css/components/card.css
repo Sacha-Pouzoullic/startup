@@ -1,0 +1,61 @@
+/* Card grid */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Feature card */
+.card {
+  display: flex;
+  align-items: center;
+  flex-basis: 380px;
+  flex-grow: 0;
+  margin: 10px;
+  padding: 20px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.14);
+  transform: translateY(-3px);
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card h3 {
+  flex-grow: 1;
+  padding-left: 20px;
+  margin: 0;
+  font-size: 16px;
+}
+
+/* Team card */
+.card-team {
+  text-align: center;
+  flex-basis: 220px;
+  flex-grow: 0;
+  margin: 15px;
+  padding: 30px;
+  background: white;
+  border-radius: 5px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-team h3 {
+  margin: 12px 0 5px 0;
+  font-size: 16px;
+}
+
+.card-team p {
+  font-size: 14px;
+  margin: 0;
+}

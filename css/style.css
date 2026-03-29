@@ -1,0 +1,104 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Merriweather:wght@700&display=swap");
+
+/* Component imports */
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+
+/* General */
+body {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgb(50, 50, 50);
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+  color: #e67e22;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #d35400;
+}
+
+p {
+  color: rgb(100, 100, 100);
+}
+
+/* Container */
+.container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+/* Section */
+.section {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.section h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.section p {
+  font-size: 17px;
+  margin-bottom: 35px;
+}
+
+.section-grey {
+  background-color: #f5f5f5;
+}
+
+/* Footer */
+.footer {
+  background-color: rgb(35, 35, 45);
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+}
+
+.footer p {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.footer a {
+  color: #e67e22;
+  font-size: 18px;
+}
+
+.footer a:hover {
+  color: white;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
